@@ -1,0 +1,6 @@
+{
+  "name": "Shaam-e-Mohabbat",
+  "description": "शाम-ए-मोहब्बत — गुलाबी संध्याकाळ. An interactive romantic evening music and original Hindi Shayari experience curated for yashuK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
